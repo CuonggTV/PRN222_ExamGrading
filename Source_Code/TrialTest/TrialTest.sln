@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36127.28 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LionPetManagement_CuongTV", "LionPetManagement_CuongTV\LionPetManagement_CuongTV.csproj", "{BBE34B74-469F-453C-A7D6-14B81F5603DD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LionPetManagement_CuongTV.Repository", "LionPetManagement_CuongTV.Repository\LionPetManagement_CuongTV.Repository.csproj", "{B5BBBC81-7A16-4C16-BB43-51568F8B4980}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LionPetManagement_CuongTV.Service", "LionPetManagement_CuongTV.Service\LionPetManagement_CuongTV.Service.csproj", "{5AD7CD7E-EC2E-4C51-996F-877103E6CF6A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BBE34B74-469F-453C-A7D6-14B81F5603DD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BBE34B74-469F-453C-A7D6-14B81F5603DD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BBE34B74-469F-453C-A7D6-14B81F5603DD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BBE34B74-469F-453C-A7D6-14B81F5603DD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B5BBBC81-7A16-4C16-BB43-51568F8B4980}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B5BBBC81-7A16-4C16-BB43-51568F8B4980}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B5BBBC81-7A16-4C16-BB43-51568F8B4980}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B5BBBC81-7A16-4C16-BB43-51568F8B4980}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5AD7CD7E-EC2E-4C51-996F-877103E6CF6A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5AD7CD7E-EC2E-4C51-996F-877103E6CF6A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5AD7CD7E-EC2E-4C51-996F-877103E6CF6A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5AD7CD7E-EC2E-4C51-996F-877103E6CF6A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F93A258C-51F5-4DE8-875B-A58D1628604C}
+	EndGlobalSection
+EndGlobal

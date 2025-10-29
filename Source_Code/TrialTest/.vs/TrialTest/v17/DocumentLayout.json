@@ -1,0 +1,487 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|d:\\workplace\\fpt education\\su25\\prn222\\trial\\trial_2\\trialtest\\lionpetmanagement_cuongtv\\pages\\lionprofile\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|solutionrelative:lionpetmanagement_cuongtv\\pages\\lionprofile\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|d:\\workplace\\fpt education\\su25\\prn222\\trial\\trial_2\\trialtest\\lionpetmanagement_cuongtv\\pages\\lionprofile\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|solutionrelative:lionpetmanagement_cuongtv\\pages\\lionprofile\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|d:\\workplace\\fpt education\\su25\\prn222\\trial\\trial_2\\trialtest\\lionpetmanagement_cuongtv\\pages\\lionprofile\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|solutionrelative:lionpetmanagement_cuongtv\\pages\\lionprofile\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|d:\\workplace\\fpt education\\su25\\prn222\\trial\\trial_2\\trialtest\\lionpetmanagement_cuongtv\\pages\\lionprofile\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|solutionrelative:lionpetmanagement_cuongtv\\pages\\lionprofile\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|d:\\workplace\\fpt education\\su25\\prn222\\trial\\trial_2\\trialtest\\lionpetmanagement_cuongtv\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|solutionrelative:lionpetmanagement_cuongtv\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|d:\\workplace\\fpt education\\su25\\prn222\\trial\\trial_2\\trialtest\\lionpetmanagement_cuongtv\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|solutionrelative:lionpetmanagement_cuongtv\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|d:\\workplace\\fpt education\\su25\\prn222\\trial\\trial_2\\trialtest\\lionpetmanagement_cuongtv\\pages\\lionprofile\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|solutionrelative:lionpetmanagement_cuongtv\\pages\\lionprofile\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD7CD7E-EC2E-4C51-996F-877103E6CF6A}|LionPetManagement_CuongTV.Service\\LionPetManagement_CuongTV.Service.csproj|d:\\workplace\\fpt education\\su25\\prn222\\trial\\trial_2\\trialtest\\lionpetmanagement_cuongtv.service\\lionprofileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AD7CD7E-EC2E-4C51-996F-877103E6CF6A}|LionPetManagement_CuongTV.Service\\LionPetManagement_CuongTV.Service.csproj|solutionrelative:lionpetmanagement_cuongtv.service\\lionprofileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD7CD7E-EC2E-4C51-996F-877103E6CF6A}|LionPetManagement_CuongTV.Service\\LionPetManagement_CuongTV.Service.csproj|d:\\workplace\\fpt education\\su25\\prn222\\trial\\trial_2\\trialtest\\lionpetmanagement_cuongtv.service\\lionaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AD7CD7E-EC2E-4C51-996F-877103E6CF6A}|LionPetManagement_CuongTV.Service\\LionPetManagement_CuongTV.Service.csproj|solutionrelative:lionpetmanagement_cuongtv.service\\lionaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5BBBC81-7A16-4C16-BB43-51568F8B4980}|LionPetManagement_CuongTV.Repository\\LionPetManagement_CuongTV.Repository.csproj|d:\\workplace\\fpt education\\su25\\prn222\\trial\\trial_2\\trialtest\\lionpetmanagement_cuongtv.repository\\repository\\lionprofilerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5BBBC81-7A16-4C16-BB43-51568F8B4980}|LionPetManagement_CuongTV.Repository\\LionPetManagement_CuongTV.Repository.csproj|solutionrelative:lionpetmanagement_cuongtv.repository\\repository\\lionprofilerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5BBBC81-7A16-4C16-BB43-51568F8B4980}|LionPetManagement_CuongTV.Repository\\LionPetManagement_CuongTV.Repository.csproj|d:\\workplace\\fpt education\\su25\\prn222\\trial\\trial_2\\trialtest\\lionpetmanagement_cuongtv.repository\\repository\\lionaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5BBBC81-7A16-4C16-BB43-51568F8B4980}|LionPetManagement_CuongTV.Repository\\LionPetManagement_CuongTV.Repository.csproj|solutionrelative:lionpetmanagement_cuongtv.repository\\repository\\lionaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|d:\\workplace\\fpt education\\su25\\prn222\\trial\\trial_2\\trialtest\\lionpetmanagement_cuongtv\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|solutionrelative:lionpetmanagement_cuongtv\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|d:\\workplace\\fpt education\\su25\\prn222\\trial\\trial_2\\trialtest\\lionpetmanagement_cuongtv\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|solutionrelative:lionpetmanagement_cuongtv\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|d:\\workplace\\fpt education\\su25\\prn222\\trial\\trial_2\\trialtest\\lionpetmanagement_cuongtv\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|solutionrelative:lionpetmanagement_cuongtv\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|d:\\workplace\\fpt education\\su25\\prn222\\trial\\trial_2\\trialtest\\lionpetmanagement_cuongtv\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|solutionrelative:lionpetmanagement_cuongtv\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|d:\\workplace\\fpt education\\su25\\prn222\\trial\\trial_2\\trialtest\\lionpetmanagement_cuongtv\\pages\\lionprofile\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|solutionrelative:lionpetmanagement_cuongtv\\pages\\lionprofile\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|d:\\workplace\\fpt education\\su25\\prn222\\trial\\trial_2\\trialtest\\lionpetmanagement_cuongtv\\pages\\lionprofile\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|solutionrelative:lionpetmanagement_cuongtv\\pages\\lionprofile\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|d:\\workplace\\fpt education\\su25\\prn222\\trial\\trial_2\\trialtest\\lionpetmanagement_cuongtv\\lionpetmanagement_cuongtv.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|solutionrelative:lionpetmanagement_cuongtv\\lionpetmanagement_cuongtv.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD7CD7E-EC2E-4C51-996F-877103E6CF6A}|LionPetManagement_CuongTV.Service\\LionPetManagement_CuongTV.Service.csproj|d:\\workplace\\fpt education\\su25\\prn222\\trial\\trial_2\\trialtest\\lionpetmanagement_cuongtv.service\\lionpetmanagement_cuongtv.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5AD7CD7E-EC2E-4C51-996F-877103E6CF6A}|LionPetManagement_CuongTV.Service\\LionPetManagement_CuongTV.Service.csproj|solutionrelative:lionpetmanagement_cuongtv.service\\lionpetmanagement_cuongtv.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5BBBC81-7A16-4C16-BB43-51568F8B4980}|LionPetManagement_CuongTV.Repository\\LionPetManagement_CuongTV.Repository.csproj|d:\\workplace\\fpt education\\su25\\prn222\\trial\\trial_2\\trialtest\\lionpetmanagement_cuongtv.repository\\lionpetmanagement_cuongtv.repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B5BBBC81-7A16-4C16-BB43-51568F8B4980}|LionPetManagement_CuongTV.Repository\\LionPetManagement_CuongTV.Repository.csproj|solutionrelative:lionpetmanagement_cuongtv.repository\\lionpetmanagement_cuongtv.repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AD7CD7E-EC2E-4C51-996F-877103E6CF6A}|LionPetManagement_CuongTV.Service\\LionPetManagement_CuongTV.Service.csproj|d:\\workplace\\fpt education\\su25\\prn222\\trial\\trial_2\\trialtest\\lionpetmanagement_cuongtv.service\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AD7CD7E-EC2E-4C51-996F-877103E6CF6A}|LionPetManagement_CuongTV.Service\\LionPetManagement_CuongTV.Service.csproj|solutionrelative:lionpetmanagement_cuongtv.service\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|d:\\workplace\\fpt education\\su25\\prn222\\trial\\trial_2\\trialtest\\lionpetmanagement_cuongtv\\pages\\lionprofile\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|solutionrelative:lionpetmanagement_cuongtv\\pages\\lionprofile\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|d:\\workplace\\fpt education\\su25\\prn222\\trial\\trial_2\\trialtest\\lionpetmanagement_cuongtv\\pages\\lionprofile\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|solutionrelative:lionpetmanagement_cuongtv\\pages\\lionprofile\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5BBBC81-7A16-4C16-BB43-51568F8B4980}|LionPetManagement_CuongTV.Repository\\LionPetManagement_CuongTV.Repository.csproj|d:\\workplace\\fpt education\\su25\\prn222\\trial\\trial_2\\trialtest\\lionpetmanagement_cuongtv.repository\\models\\lionprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5BBBC81-7A16-4C16-BB43-51568F8B4980}|LionPetManagement_CuongTV.Repository\\LionPetManagement_CuongTV.Repository.csproj|solutionrelative:lionpetmanagement_cuongtv.repository\\models\\lionprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|d:\\workplace\\fpt education\\su25\\prn222\\trial\\trial_2\\trialtest\\lionpetmanagement_cuongtv\\pages\\lionprofile\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBE34B74-469F-453C-A7D6-14B81F5603DD}|LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj|solutionrelative:lionpetmanagement_cuongtv\\pages\\lionprofile\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5BBBC81-7A16-4C16-BB43-51568F8B4980}|LionPetManagement_CuongTV.Repository\\LionPetManagement_CuongTV.Repository.csproj|d:\\workplace\\fpt education\\su25\\prn222\\trial\\trial_2\\trialtest\\lionpetmanagement_cuongtv.repository\\models\\su25liondbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5BBBC81-7A16-4C16-BB43-51568F8B4980}|LionPetManagement_CuongTV.Repository\\LionPetManagement_CuongTV.Repository.csproj|solutionrelative:lionpetmanagement_cuongtv.repository\\models\\su25liondbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1051,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\LionProfile\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongTV\\Pages\\LionProfile\\Edit.cshtml.cs",
+              "ToolTip": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\LionProfile\\Edit.cshtml.cs",
+              "RelativeToolTip": "LionPetManagement_CuongTV\\Pages\\LionProfile\\Edit.cshtml.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAkwBYAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T22:27:19.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\LionProfile\\Index.cshtml",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongTV\\Pages\\LionProfile\\Index.cshtml",
+              "ToolTip": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\LionProfile\\Index.cshtml",
+              "RelativeToolTip": "LionPetManagement_CuongTV\\Pages\\LionProfile\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB8AAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-19T22:27:20.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\appsettings.json",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongTV\\appsettings.json",
+              "ToolTip": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\appsettings.json",
+              "RelativeToolTip": "LionPetManagement_CuongTV\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-19T21:28:09.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Program.cs",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongTV\\Program.cs",
+              "ToolTip": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Program.cs",
+              "RelativeToolTip": "LionPetManagement_CuongTV\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T21:29:25.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LionAccountService.cs",
+              "DocumentMoniker": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV.Service\\LionAccountService.cs",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongTV.Service\\LionAccountService.cs",
+              "ToolTip": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV.Service\\LionAccountService.cs",
+              "RelativeToolTip": "LionPetManagement_CuongTV.Service\\LionAccountService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAvwA4AAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T22:47:45.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongTV\\Pages\\Login.cshtml.cs",
+              "ToolTip": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\Login.cshtml.cs",
+              "RelativeToolTip": "LionPetManagement_CuongTV\\Pages\\Login.cshtml.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAqwCoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T22:35:25.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\LionProfile\\Edit.cshtml",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongTV\\Pages\\LionProfile\\Edit.cshtml",
+              "ToolTip": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\LionProfile\\Edit.cshtml",
+              "RelativeToolTip": "LionPetManagement_CuongTV\\Pages\\LionProfile\\Edit.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAqwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-19T22:27:19.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\LionProfile\\Details.cshtml",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongTV\\Pages\\LionProfile\\Details.cshtml",
+              "ToolTip": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\LionProfile\\Details.cshtml",
+              "RelativeToolTip": "LionPetManagement_CuongTV\\Pages\\LionProfile\\Details.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-19T22:27:19.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\LionProfile\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongTV\\Pages\\LionProfile\\Details.cshtml.cs",
+              "ToolTip": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\LionProfile\\Details.cshtml.cs",
+              "RelativeToolTip": "LionPetManagement_CuongTV\\Pages\\LionProfile\\Details.cshtml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T22:27:19.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\LionProfile\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongTV\\Pages\\LionProfile\\Index.cshtml.cs",
+              "ToolTip": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\LionProfile\\Index.cshtml.cs",
+              "RelativeToolTip": "LionPetManagement_CuongTV\\Pages\\LionProfile\\Index.cshtml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAzwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T22:27:20.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LionProfileService.cs",
+              "DocumentMoniker": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV.Service\\LionProfileService.cs",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongTV.Service\\LionProfileService.cs",
+              "ToolTip": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV.Service\\LionProfileService.cs",
+              "RelativeToolTip": "LionPetManagement_CuongTV.Service\\LionProfileService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAEwBIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T23:22:24.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\Login.cshtml",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongTV\\Pages\\Login.cshtml",
+              "ToolTip": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\Login.cshtml",
+              "RelativeToolTip": "LionPetManagement_CuongTV\\Pages\\Login.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAA4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-19T22:32:47.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\LionProfile\\Create.cshtml",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongTV\\Pages\\LionProfile\\Create.cshtml",
+              "ToolTip": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\LionProfile\\Create.cshtml",
+              "RelativeToolTip": "LionPetManagement_CuongTV\\Pages\\LionProfile\\Create.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-19T22:27:19.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LionProfileRepository.cs",
+              "DocumentMoniker": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV.Repository\\Repository\\LionProfileRepository.cs",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongTV.Repository\\Repository\\LionProfileRepository.cs",
+              "ToolTip": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV.Repository\\Repository\\LionProfileRepository.cs",
+              "RelativeToolTip": "LionPetManagement_CuongTV.Repository\\Repository\\LionProfileRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T22:39:22.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LionAccountRepository.cs",
+              "DocumentMoniker": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV.Repository\\Repository\\LionAccountRepository.cs",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongTV.Repository\\Repository\\LionAccountRepository.cs",
+              "ToolTip": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV.Repository\\Repository\\LionAccountRepository.cs",
+              "RelativeToolTip": "LionPetManagement_CuongTV.Repository\\Repository\\LionAccountRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAmwBQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T22:42:04.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongTV\\Pages\\Index.cshtml.cs",
+              "ToolTip": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "LionPetManagement_CuongTV\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T23:05:36.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV.Service\\Class1.cs",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongTV.Service\\Class1.cs",
+              "ToolTip": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV.Service\\Class1.cs",
+              "RelativeToolTip": "LionPetManagement_CuongTV.Service\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T22:38:00.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LionPetManagement_CuongTV.csproj",
+              "DocumentMoniker": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj",
+              "ToolTip": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj",
+              "RelativeToolTip": "LionPetManagement_CuongTV\\LionPetManagement_CuongTV.csproj",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-19T21:29:04.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongTV\\Pages\\Index.cshtml",
+              "ToolTip": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\Index.cshtml",
+              "RelativeToolTip": "LionPetManagement_CuongTV\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-19T22:32:21.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LionPetManagement_CuongTV.Service.csproj",
+              "DocumentMoniker": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV.Service\\LionPetManagement_CuongTV.Service.csproj",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongTV.Service\\LionPetManagement_CuongTV.Service.csproj",
+              "ToolTip": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV.Service\\LionPetManagement_CuongTV.Service.csproj",
+              "RelativeToolTip": "LionPetManagement_CuongTV.Service\\LionPetManagement_CuongTV.Service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-19T22:47:23.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LionPetManagement_CuongTV.Repository.csproj",
+              "DocumentMoniker": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV.Repository\\LionPetManagement_CuongTV.Repository.csproj",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongTV.Repository\\LionPetManagement_CuongTV.Repository.csproj",
+              "ToolTip": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV.Repository\\LionPetManagement_CuongTV.Repository.csproj",
+              "RelativeToolTip": "LionPetManagement_CuongTV.Repository\\LionPetManagement_CuongTV.Repository.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-19T22:25:40.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\LionProfile\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongTV\\Pages\\LionProfile\\Create.cshtml.cs",
+              "ToolTip": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\LionProfile\\Create.cshtml.cs",
+              "RelativeToolTip": "LionPetManagement_CuongTV\\Pages\\LionProfile\\Create.cshtml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwBsAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T22:27:19.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\LionProfile\\Delete.cshtml",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongTV\\Pages\\LionProfile\\Delete.cshtml",
+              "ToolTip": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\LionProfile\\Delete.cshtml",
+              "RelativeToolTip": "LionPetManagement_CuongTV\\Pages\\LionProfile\\Delete.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-19T22:27:20.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\LionProfile\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongTV\\Pages\\LionProfile\\Delete.cshtml.cs",
+              "ToolTip": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV\\Pages\\LionProfile\\Delete.cshtml.cs",
+              "RelativeToolTip": "LionPetManagement_CuongTV\\Pages\\LionProfile\\Delete.cshtml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBUAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T22:27:20.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LionProfile.cs",
+              "DocumentMoniker": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV.Repository\\Models\\LionProfile.cs",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongTV.Repository\\Models\\LionProfile.cs",
+              "ToolTip": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV.Repository\\Models\\LionProfile.cs",
+              "RelativeToolTip": "LionPetManagement_CuongTV.Repository\\Models\\LionProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T22:27:59.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SU25LionDBContext.cs",
+              "DocumentMoniker": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV.Repository\\Models\\SU25LionDBContext.cs",
+              "RelativeDocumentMoniker": "LionPetManagement_CuongTV.Repository\\Models\\SU25LionDBContext.cs",
+              "ToolTip": "D:\\Workplace\\FPT Education\\SU25\\PRN222\\Trial\\Trial_2\\TrialTest\\LionPetManagement_CuongTV.Repository\\Models\\SU25LionDBContext.cs",
+              "RelativeToolTip": "LionPetManagement_CuongTV.Repository\\Models\\SU25LionDBContext.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAiwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T22:24:10.13Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 293,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

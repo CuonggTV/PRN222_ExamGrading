@@ -1,0 +1,18 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PRN222_ExamGrading", "PRN222_ExamGrading\PRN222_ExamGrading.csproj", "{3589DBDD-DCA8-453C-9BA4-EFE16E60E4EF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Source_Code", "Source_Code", "{2AC2B507-02B3-4BF9-BEBF-D25BE6BB13CF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3589DBDD-DCA8-453C-9BA4-EFE16E60E4EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3589DBDD-DCA8-453C-9BA4-EFE16E60E4EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3589DBDD-DCA8-453C-9BA4-EFE16E60E4EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3589DBDD-DCA8-453C-9BA4-EFE16E60E4EF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
